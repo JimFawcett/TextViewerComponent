@@ -8,7 +8,7 @@ The component accepts arbitrary HTML in its content slot, making it suitable for
 
 Open `TextViewerComponent.html` in a browser to see the component floating beside body text with interactive width control.
 
-![TextViewerComponent demo](pictures/Helmet_CapeCod_2012.jpg)
+<img src="pictures/Helmet_CapeCod_2012.jpg" width="400" alt="TextViewerComponent demo">
 
 ## Installation
 
